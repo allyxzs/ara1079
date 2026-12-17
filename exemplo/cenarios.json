@@ -1,0 +1,34 @@
+{
+    "scenarios": [
+        {
+            "load_t": 20,
+            "name": "Aurora Footbridge",
+            "span_m": 30,
+            "wind_kmh": 45
+        },
+        {
+            "load_t": 45,
+            "name": "Vale Verde Crossing",
+            "span_m": 38,
+            "wind_kmh": 65
+        },
+        {
+            "load_t": 70,
+            "name": "Serra Azul Viaduct",
+            "span_m": 48,
+            "wind_kmh": 90
+        },
+        {
+            "load_t": 55,
+            "name": "Porto Vento Span",
+            "span_m": 55,
+            "wind_kmh": 120
+        },
+        {
+            "load_t": 90,
+            "name": "Overload Test",
+            "span_m": 50,
+            "wind_kmh": 110
+        }
+    ]
+}
