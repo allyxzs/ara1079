@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Bridge utilisation by scenario">
+<rect width="880" height="460" fill="#160b26"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#f5f0ff">ARA 1079 — Bridge utilisation by scenario (%)</text>
+<line x1="611.4" y1="70" x2="611.4" y2="420" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 5"/><text x="597.4" y="66" font-family="monospace" font-size="14" fill="#fca5a5">100%</text>
+<text x="40" y="108" font-family="monospace" font-size="15" fill="#ddd6fe">Overload Test</text><rect x="240" y="86" width="496.2" height="34" rx="9" fill="#ef4444"/><text x="748.2" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">133.58% over_limit</text>
+<text x="40" y="172" font-family="monospace" font-size="15" fill="#ddd6fe">Serra Azul Viaduct</text><rect x="240" y="150" width="368.5" height="34" rx="9" fill="#f97316"/><text x="620.5" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">99.21% near_limit</text>
+<text x="40" y="236" font-family="monospace" font-size="15" fill="#ddd6fe">Porto Vento Span</text><rect x="240" y="214" width="346.6" height="34" rx="9" fill="#f97316"/><text x="598.6" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">93.32% near_limit</text>
+<text x="40" y="300" font-family="monospace" font-size="15" fill="#ddd6fe">Vale Verde Crossing</text><rect x="240" y="278" width="187.8" height="34" rx="9" fill="#a78bfa"/><text x="439.8" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">50.55% comfortable</text>
+<text x="40" y="364" font-family="monospace" font-size="15" fill="#ddd6fe">Aurora Footbridge</text><rect x="240" y="342" width="67.0" height="34" rx="9" fill="#a78bfa"/><text x="319.0" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">18.04% comfortable</text>
+</svg>

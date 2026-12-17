@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1079">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#160b26"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<rect x="66" y="52" width="10" height="104" rx="5" fill="#7c3aed"/>
+<rect x="164" y="52" width="10" height="104" rx="5" fill="#7c3aed"/>
+<path d="M71 58 L36 138 M71 58 L104 146 M169 58 L136 146 M169 58 L204 138" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/>
+<path d="M30 136 Q120 172 210 136" fill="none" stroke="url(#g)" stroke-width="11" stroke-linecap="round"/>
+<rect x="102" y="118" width="34" height="18" rx="5" fill="#22d3ee"/>
+<circle cx="112" cy="140" r="6" fill="#160b26" stroke="#e9d5ff" stroke-width="3"/>
+<circle cx="132" cy="140" r="6" fill="#160b26" stroke="#e9d5ff" stroke-width="3"/>
+<path d="M34 186 Q74 174 114 186 T194 186" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<text x="120" y="220" text-anchor="middle" font-family="monospace" font-size="28" font-weight="700" fill="#f5f0ff">ARA 1079</text>
+</svg>
