@@ -1,0 +1,18 @@
+[package]
+name = "ara1079"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1079 Bridge Lab - local educational bridge scenario simulator, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1079"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1079"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
